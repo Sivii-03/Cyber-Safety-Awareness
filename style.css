@@ -67,3 +67,35 @@ button:hover {
     background-color: #007c99;
 }
 
+.hero {
+    background: linear-gradient(135deg, #102a43, #075985);
+    padding: 40px 20px;
+    margin: 30px auto;
+    border-radius: 15px;
+    max-width: 850px;
+    text-align: center;
+}
+
+.hero h2 {
+    color: #00d4ff;
+    font-size: 32px;
+}
+
+.hero p {
+    color: white;
+    font-size: 18px;
+}
+
+footer {
+    background-color: #111827;
+    color: #94a3b8;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 2px solid #00d4ff;
+}
+
+footer p {
+    font-size: 14px;
+}
+
