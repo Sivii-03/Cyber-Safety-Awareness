@@ -10,11 +10,14 @@
 <body>
 
     <h1>Cyber Safety Awareness</h1>
+    <button onclick="toggleMode()">Change Theme 🌙</button>
     <p>Stay Safe. Stay Smart. Stay Secure.</p>
 <nav>
     <a href="#home">Home</a>
     <a href="#password">Password Safety</a>
     <a href="#phishing">Phishing Awareness</a>
+    <a href="#online-safety">Online Safety</a>
+    <a href="#contact">Contact Us</a>
     <a href="#quiz">Cyber Quiz</a>
 </nav>
 
@@ -22,6 +25,22 @@
     <div class="hero">
     <h2>Your Digital Safety Matters!</h2>
     <p>Think Before You Click. Stay Safe Online.</p>
+</div>
+<div class="stats">
+    <div class="stat-card">
+        <h2>100%</h2>
+        <p>Stay Alert</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>24/7</h2>
+        <p>Stay Protected</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>1 Goal</h2>
+        <p>Cyber Safety</p>
+    </div>
 </div>
     <h2>Welcome to Cyber Safety</h2>
     <p>
@@ -61,21 +80,62 @@
 
 <section id="quiz">
     <h2>Cyber Safety Quiz</h2>
+<div class="progress-container">
+    <div id="progressBar"></div>
+</div>
 
-    <p>What should you do if you receive a suspicious link?</p>
+<p id="progressText">Question 1 of 5</p>
+    <div id="questionBox">
+        <h3 id="question">Question will appear here</h3>
+        <div id="answers"></div>
+    </div>
 
-    <button onclick="checkAnswer('wrong')">
-        Click the link
+    <p id="score"></p>
+    <button onclick="nextQuestion()" id="nextBtn" hidden>
+        Next Question
     </button>
-
-    <button onclick="checkAnswer('correct')">
-        Ignore and report it
-    </button>
-
-    <p id="result"></p>
 </section>
-<script src="script.js"></script>
 
+<section id="online-safety">
+    <h2>Online Safety Tips</h2>
+
+    <ul>
+        <li>Use secure websites (HTTPS).</li>
+        <li>Avoid sharing personal information publicly.</li>
+        <li>Keep your apps and software updated.</li>
+        <li>Use two-factor authentication.</li>
+        <li>Be careful when using public Wi-Fi.</li>
+    </ul>
+</section>
+
+<div class="password-checker">
+    <h3>Check Your Password Strength</h3>
+
+    <input
+        type="password"
+        id="passwordInput"
+        placeholder="Enter a sample password"
+    >
+
+    <button onclick="checkPassword()">
+        Check Strength
+    </button>
+
+    <p id="strengthResult"></p>
+</div>
+
+<script src="script.js"></script>
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Have questions about cyber safety?</p>
+    <p>Email: cybersafety@example.com</p>
+    <p>Stay alert. Stay protected!</p>
+<div class="tips-generator">
+    <h3>Daily Cyber Safety Tip</h3>
+    <button onclick="showTip()">Get a Safety Tip</button>
+    <p id="dailyTip"></p>
+</div>
+</section>
 <footer>
     <p>© 2026 Cyber Safety Awareness</p>
     <p>Stay Safe. Stay Smart. Stay Secure.</p>
