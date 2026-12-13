@@ -99,7 +99,8 @@ function checkPassword() {
 }
 function toggleMode() {
     document.body.classList.toggle("light-mode");
-}function showTip() {
+}
+function showTip() {
     const tips = [
         "Never share your passwords with anyone.",
         "Avoid clicking suspicious links.",
@@ -112,3 +113,14 @@ function toggleMode() {
 
     document.getElementById("dailyTip").innerHTML = tips[randomTip];
 }
+document.getElementById("feedbackForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    let name = document.getElementById("visitorName").value;
+    let feedback = document.getElementById("visitorFeedback").value;
+
+    document.getElementById("feedbackMessage").innerText =
+        "Thank you, " + name + "! Your feedback has been received.";
+
+    document.getElementById("feedbackForm").reset();
+});
