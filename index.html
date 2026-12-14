@@ -10,6 +10,8 @@
 <body>
 
     <h1>Cyber Safety Awareness</h1>
+    <button onclick="changeLanguage('en')">English</button>
+    <button onclick="changeLanguage('ta')">தமிழ்</button>
     <button onclick="toggleMode()">Change Theme 🌙</button>
     <p>Stay Safe. Stay Smart. Stay Secure.</p>
 <nav>
@@ -23,8 +25,8 @@
 
 <section id="home">
     <div class="hero">
-    <h2>Your Digital Safety Matters!</h2>
-    <p>Think Before You Click. Stay Safe Online.</p>
+    <h2 id="heroTitle">Your Digital Safety Matters!</h2>
+    <p id="heroText">Think Before You Click. Stay Safe Online.</p>
 </div>
 <div class="stats">
     <div class="stat-card">
@@ -54,32 +56,32 @@
 </section>
 
 <section id="password">
-    <h2>Password Safety</h2>
-    <p>Protect your accounts with strong passwords.</p>
+    <h2 id="passwordTitle">Password Safety</h2>
+    <p id="passwordText">Protect your accounts with strong passwords.</p>
 
     <ul>
-        <li>Use long and unique passwords.</li>
-        <li>Never share your passwords.</li>
-        <li>Enable Two-Factor Authentication.</li>
-        <li>Avoid using personal information.</li>
+        <li id="pass1">Use long and unique passwords.</li>
+        <li id="pass2">Never share your passwords.</li>
+        <li id="pass3">Enable Two-Factor Authentication.</li>
+        <li id="pass4">Avoid using personal information.</li>
     </ul>
 </section>
 
 <section id="phishing">
-    <h2>Phishing Awareness</h2>
+    <h2 id="phishingTitle">Phishing Awareness</h2>
 
-    <p>Phishing is an online scam used to steal personal information.</p>
+    <p id="phishingText">Phishing is an online scam used to steal personal information.</p>
 
     <ul>
-        <li>Don't click unknown links.</li>
-        <li>Check the sender's email address.</li>
-        <li>Never share OTPs.</li>
-        <li>Report suspicious messages.</li>
+        <li id="phish1">Don't click unknown links.</li>
+        <li id="phish2">Check the sender's email address.</li>
+        <li id="phish3">Never share OTPs.</li>
+        <li id="phish4">Report suspicious messages.</li>
     </ul>
 </section>
 
 <section id="quiz">
-    <h2>Cyber Safety Quiz</h2>
+   <h2 id="quizTitle">Cyber Safety Quiz</h2>
 <div class="progress-container">
     <div id="progressBar"></div>
 </div>
@@ -124,7 +126,6 @@
     <p id="strengthResult"></p>
 </div>
 
-<script src="script.js"></script>
 <section id="contact">
     <h2>Contact Us</h2>
     <p>Have questions about cyber safety?</p>
@@ -162,5 +163,8 @@
     <p>© 2026 Cyber Safety Awareness</p>
     <p>Stay Safe. Stay Smart. Stay Secure.</p>
 </footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>
